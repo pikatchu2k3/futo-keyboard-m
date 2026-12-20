@@ -1338,7 +1338,7 @@ val ClipboardHistoryAction = Action(
             }
 
             @Composable
-            override fun WindowTitleBar(rowScope: RowScope) = with(rowScope) {
+            override fun WindowTitleBar(rowScope: RowScope): Unit = with(rowScope) {
                 if(searching.value) {
                     ActionHeaderSearch(searchText, Modifier.weight(1.0f),
                         placeholder = stringResource(R.string.action_clipboard_manager_enter_your_search))
