@@ -396,6 +396,8 @@ android {
         viewBinding true
         mlModelBinding true
         buildConfig true
+        // AGP 9: resValues ist standardmaessig aus -> trial-Flavor nutzt resValue("app_name")
+        resValues true
     }
     androidResources {
         noCompress 'dict'
